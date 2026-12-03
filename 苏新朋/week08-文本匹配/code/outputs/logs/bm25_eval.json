@@ -1,0 +1,37 @@
+{
+  "method": "bm25",
+  "argv": [
+    "baseline\\bm25.py",
+    "--split",
+    "test"
+  ],
+  "args": {
+    "data_dir": "D:\\BaiduNetdiskDownload\\大模型学习\\week07-文本匹配\\code\\data\\lcqmc",
+    "split": "test",
+    "k1": 1.5,
+    "b": 0.75,
+    "limit": 0
+  },
+  "env": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "time": "2026-12-03 15:50:08",
+    "torch": "2.6.0+cpu",
+    "cuda_available": false,
+    "transformers": "4.55.0"
+  },
+  "runtime_s": 4.79,
+  "metrics": {
+    "accuracy": 0.67656,
+    "f1": 0.6733192749384737,
+    "f1_pos": 0.6407818747223456,
+    "threshold": 67.76195925071058,
+    "score_min": 12.837,
+    "score_max": 173.9839
+  },
+  "n_samples": 12500,
+  "split": "test",
+  "k1": 1.5,
+  "b": 0.75,
+  "score_ms_per_pair": 0.017
+}

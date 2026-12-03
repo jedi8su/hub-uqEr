@@ -1,0 +1,42 @@
+{
+  "method": "tfidf_svm",
+  "argv": [
+    "baseline\\tfidf_svm.py",
+    "--split",
+    "test"
+  ],
+  "args": {
+    "data_dir": "D:\\BaiduNetdiskDownload\\大模型学习\\week07-文本匹配\\code\\data\\lcqmc",
+    "split": "test",
+    "C": 1.0,
+    "ngram_min": 1,
+    "ngram_max": 3,
+    "max_features": 300000
+  },
+  "env": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "time": "2026-12-03 15:50:12",
+    "torch": "2.6.0+cpu",
+    "cuda_available": false,
+    "transformers": "4.55.0"
+  },
+  "runtime_s": 8.45,
+  "metrics": {
+    "accuracy": 0.68304,
+    "f1": 0.6775708085103546,
+    "f1_pos": 0.719563986409966,
+    "threshold": -0.03246736431131492
+  },
+  "n_samples": 12500,
+  "split": "test",
+  "C": 1.0,
+  "ngram": "1-3",
+  "n_features": 114225,
+  "fit_s": 0.7,
+  "metrics_at_default_threshold": {
+    "accuracy": 0.688,
+    "f1": 0.6839442594630525,
+    "f1_pos": 0.719747053751078
+  }
+}

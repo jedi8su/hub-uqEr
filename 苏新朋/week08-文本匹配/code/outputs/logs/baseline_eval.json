@@ -1,0 +1,68 @@
+{
+  "dataset": "LCQMC",
+  "note": "三个无训练/弱训练基线，与 BERT 三路同口径（Acc / F1 weighted / F1 正例）",
+  "methods": {
+    "bm25": {
+      "metrics": {
+        "accuracy": 0.67656,
+        "f1": 0.6733192749384737,
+        "f1_pos": 0.6407818747223456,
+        "threshold": 67.76195925071058,
+        "score_min": 12.837,
+        "score_max": 173.9839
+      },
+      "runtime_s": 2.03,
+      "k1": 1.5,
+      "b": 0.75,
+      "n_samples": 12500,
+      "split": "test"
+    },
+    "edit_distance": {
+      "metrics": {
+        "accuracy": 0.70088,
+        "f1": 0.6938133071491492,
+        "f1_pos": 0.647297424771248,
+        "threshold": 0.73
+      },
+      "runtime_s": 2.28,
+      "primary_variant": "char_jaccard",
+      "variants": {
+        "levenshtein": {
+          "accuracy": 0.61184,
+          "f1": 0.6093196026147154,
+          "f1_pos": 0.6406990521327014,
+          "threshold": 0.51
+        },
+        "char_jaccard": {
+          "accuracy": 0.70088,
+          "f1": 0.6938133071491492,
+          "f1_pos": 0.647297424771248,
+          "threshold": 0.73
+        }
+      },
+      "n_samples": 12500,
+      "split": "test"
+    },
+    "tfidf_svm": {
+      "metrics": {
+        "accuracy": 0.68304,
+        "f1": 0.6775708085103546,
+        "f1_pos": 0.719563986409966,
+        "threshold": -0.03246736431131492
+      },
+      "runtime_s": 6.31,
+      "C": 1.0,
+      "ngram": "1-3",
+      "n_features": 114225,
+      "fit_s": 0.7,
+      "n_samples": 12500,
+      "split": "test",
+      "metrics_at_default_threshold": {
+        "accuracy": 0.688,
+        "f1": 0.6839442594630525,
+        "f1_pos": 0.719747053751078
+      }
+    }
+  },
+  "updated": "2026-12-03 15:50:12"
+}

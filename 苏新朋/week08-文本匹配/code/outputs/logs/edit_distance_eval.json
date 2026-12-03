@@ -1,0 +1,45 @@
+{
+  "method": "edit_distance",
+  "argv": [
+    "baseline\\edit_distance.py",
+    "--split",
+    "test"
+  ],
+  "args": {
+    "data_dir": "D:\\BaiduNetdiskDownload\\大模型学习\\week07-文本匹配\\code\\data\\lcqmc",
+    "split": "test",
+    "limit": 0
+  },
+  "env": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "time": "2026-12-03 15:50:08",
+    "torch": "2.6.0+cpu",
+    "cuda_available": false,
+    "transformers": "4.55.0"
+  },
+  "runtime_s": 4.79,
+  "metrics": {
+    "accuracy": 0.70088,
+    "f1": 0.6938133071491492,
+    "f1_pos": 0.647297424771248,
+    "threshold": 0.73
+  },
+  "primary_variant": "char_jaccard",
+  "variants": {
+    "levenshtein": {
+      "accuracy": 0.61184,
+      "f1": 0.6093196026147154,
+      "f1_pos": 0.6406990521327014,
+      "threshold": 0.51
+    },
+    "char_jaccard": {
+      "accuracy": 0.70088,
+      "f1": 0.6938133071491492,
+      "f1_pos": 0.647297424771248,
+      "threshold": 0.73
+    }
+  },
+  "n_samples": 12500,
+  "split": "test"
+}
