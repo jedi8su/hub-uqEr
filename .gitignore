@@ -1,10 +1,5 @@
 # 模型权重：体积大且可重新下载，不纳入版本库
 苏新朋/week5/Qwen3-0.6B/
-苏新朋/week07/xfund_experiments/methods/03_bert_linear/outputs/best.pt
-苏新朋/week07/xfund_experiments/methods/04_bert_crf/outputs/best.pt
-苏新朋/week07/xfund_experiments/models/bert-base-chinese/model.safetensors
-苏新朋/week07/xfund_experiments/methods/02_bilstm_crf/outputs/best.pt
-苏新朋/week08-文本匹配/pretrain_models/
 
 # 训练产物：可由脚本重新训练生成
 苏新朋/week5/outputs/
@@ -25,3 +20,28 @@ __pycache__/
 *.tar.gz
 *.log
 .vscode/
+
+# 模型权重、检查点及预训练模型文件不上传（包括 Git LFS）
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.ckpt
+*.gguf
+*.h5
+*.tflite
+*.msgpack
+*.ot
+*.model
+*.mlmodel
+*.pkl
+*.pickle
+*.joblib
+*.tfevents*
+
+# 整个本地预训练模型目录不纳入版本控制
+苏新朋/week07/xfund_experiments/models/
+苏新朋/week7/xfund_experiments/models/
+苏新朋/week08-文本匹配/pretrain_models/
+苏新朋/week5/Qwen3-0.6B/

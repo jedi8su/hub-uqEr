@@ -1,0 +1,6 @@
+openai>=1.40.0
+requests>=2.31.0
+
+# 验证页面（server.py）
+fastapi>=0.110.0
+uvicorn>=0.29.0
